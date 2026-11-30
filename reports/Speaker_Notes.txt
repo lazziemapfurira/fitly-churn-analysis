@@ -1,0 +1,30 @@
+Slide 1: Keeping our customers: what drives churn at Fit.ly
+Good morning. Over the last two quarters churn has been creeping up, and acquiring new customers is getting more expensive. Leadership asked Analytics for a clear picture of what drives churn and practical actions for next quarter. In the next ten minutes I will cover the goal, what we did, the three findings, one metric to manage, and four recommendations.
+
+Slide 2: More than 1 in 4 customers in our data have cancelled
+Here is the scale. In the data we were given, 27% of customers have cancelled. The 61 paying customers who left represent almost four thousand dollars of list price, about a quarter of the total. With acquisition costs rising, keeping existing customers is the cheaper route to growth. Our goal was to find out why customers leave and what we can do about it.
+
+Slide 3: We joined three separate data sources into one view of each customer
+The data came from three teams that each built their own systems, so it did not line up. Customer IDs were written differently, one field labelled state held zeros and ones rather than US states, and the churn flag was only filled in for cancelled customers. We checked every field and matched the three sources into one record per customer. We also found 46 support tickets asking for data deletion, so we removed those 43 customers from the analysis entirely. The full cleaning log is in the written report.
+
+Slide 4: Customers whose tickets take over 12 hours almost always leave
+This is the clearest pattern in the data. Customers whose support tickets were resolved in under six hours essentially never left. Once resolution goes past twelve hours, churn jumps to over 80%. About a quarter of all tickets cross that line, and it happens on chat, email and phone alike, and for every type of question. So this looks like a capacity or process issue, not one broken channel. A caveat: we do not have churn dates, so some slow tickets may be from customers who had already decided to leave. That is why we recommend a pilot to confirm the effect.
+
+Slide 5: Customers who never use the app leave; those who track workouts stay
+The second driver is engagement. More than a third of customers did nothing in the app for six months, and half of them have cancelled. Churn drops sharply with even one or two actions. The single strongest habit is tracking a workout: only one of the 89 customers who did so has left. Reading articles and watching videos help, but much less. The lesson is that customers who build an exercise routine in the app stay.
+
+Slide 6: 97% of customers who left had a slow ticket, no app activity, or both
+When we combine the two signals, the picture is stark. Customers who use the app and get fast support almost never leave. Customers who don't use the app and wait more than twelve hours for support almost all leave. Slow support hurts even engaged customers: 80% of them churn. Nearly every customer who left showed at least one of these two warning signs, which means we can spot them in advance.
+
+Slide 7: Free users churn most, but behaviour matters more than plan
+Plan type does matter: Free users churn at 38%, about double the Pro rate. But the gap is much smaller than for support speed or engagement. Within every plan, customers who use the app regularly rarely leave. So the answer for Free users is the same: get them active, and offer upgrades once they are engaged.
+
+Slide 8: Track the share of support tickets resolved within 12 hours
+We recommend leadership manage one headline number: the 12-hour resolution rate, the share of support tickets closed within twelve hours. It is 74% today and has never reached 90% in any month. It is a leading indicator: we can see it and act on it before a customer cancels, unlike churn itself, which we only learn about afterwards. Alongside it, the at-risk list tells the retention team who to call each week. Today that is 75 active customers.
+
+Slide 9: Four actions for next quarter
+Four actions, in order of impact. First, a 12-hour service standard for support, with automatic escalation at eight hours so nothing slips past. Second, a weekly at-risk call list for Customer Success, built from the two warning signs. Third, redesign onboarding around tracking the first workout, the habit most linked to staying. Fourth, for Free users, focus on getting them active before pushing upgrades. All four can start this month.
+
+Slide 10: Approve a one-quarter pilot and a weekly review of the metric
+To close: we are asking for three things. Approve the support standard and the weekly outreach now. Run them as a one-quarter pilot so we can prove the effect on churn before full rollout. And review the 12-hour resolution rate and the at-risk count every week. Analytics will also work with Engineering to start recording signup and cancellation dates, so we can track churn month by month. Thank you; happy to take questions.
+
