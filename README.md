@@ -1,4 +1,4 @@
-# Customer Churn Analysis — Fit.ly
+# Customer Churn Analysis — Fit.ly Datacamp Project
 
 **Why do subscribers leave a fitness app, and what can the business do about it?**
 
